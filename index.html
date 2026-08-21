@@ -3,137 +3,1091 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SPOTLESS HOME CARE SERVICES</title>
-<meta name="description" content="Professional home care and cleaning services by SPOTLESS HOME CARE SERVICES. Reliable, hygienic and premium service at your doorstep.">
+
+<title>SPOTLESS HOME CARE SERVICES | Professional Home Services</title>
+
+<meta name="description" content="SPOTLESS HOME CARE SERVICES provides professional water tank cleaning, home pest control, termite control and deep home cleaning services in Kandivali, Borivali and Malad.">
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#102a43;background:#fff;line-height:1.6}
-header{background:#061b2b;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-.logo{font-size:20px;font-weight:800;letter-spacing:1px}
-nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{background:linear-gradient(135deg,#061b2b,#087f8c);color:white;padding:90px 7%;text-align:center}
-.hero h1{font-size:42px;margin-bottom:15px}
-.hero p{font-size:18px;max-width:700px;margin:0 auto 28px}
-.btn{display:inline-block;background:#fff;color:#087f8c;padding:13px 25px;border-radius:30px;text-decoration:none;font-weight:bold}
-section{padding:65px 7%}
-.title{text-align:center;margin-bottom:40px}
-.title h2{font-size:30px;color:#061b2b}
-.title p{color:#66788a}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{padding:28px;border-radius:15px;background:#f4f9fa;border:1px solid #dcebed}
-.card h3{margin-bottom:10px;color:#087f8c}
-.about{background:#eef7f8}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center}
-.feature{padding:20px}
-.feature strong{display:block;font-size:18px;margin-bottom:5px}
-.contact{text-align:center;background:#061b2b;color:white}
-.contact h2{margin-bottom:15px}
-footer{background:#03111c;color:#b9c8d1;text-align:center;padding:22px;font-size:13px}
-@media(max-width:700px){
-nav{display:none}
-.hero h1{font-size:32px}
-section{padding:50px 6%}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
 }
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    color:#102a43;
+    background:#ffffff;
+    line-height:1.6;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background:#061b2b;
+    color:#ffffff;
+    padding:16px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 18px rgba(0,0,0,0.15);
+}
+
+.logo{
+    font-size:20px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.logo span{
+    color:#19c7c9;
+    display:block;
+    font-size:10px;
+    letter-spacing:2px;
+    margin-top:-3px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    color:#ffffff;
+    text-decoration:none;
+    margin-left:24px;
+    font-size:14px;
+    font-weight:600;
+    transition:0.2s;
+}
+
+nav a:hover{
+    color:#19c7c9;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    background:
+    radial-gradient(circle at 85% 20%,rgba(25,199,201,0.20),transparent 28%),
+    linear-gradient(135deg,#061b2b,#087f8c);
+    color:#ffffff;
+    padding:105px 7%;
+    text-align:center;
+    min-height:600px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.badge{
+    display:inline-block;
+    border:1px solid rgba(255,255,255,0.35);
+    background:rgba(255,255,255,0.08);
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:clamp(40px,7vw,72px);
+    line-height:1.05;
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    color:#19c7c9;
+}
+
+.hero p{
+    font-size:18px;
+    color:#d7eeee;
+    max-width:700px;
+    margin:0 auto 32px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:14px;
+    flex-wrap:wrap;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn{
+    display:inline-block;
+    padding:14px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    border:1px solid transparent;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.primary{
+    background:#19c7c9;
+    color:#061b2b;
+}
+
+.primary:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(25,199,201,0.25);
+}
+
+.secondary{
+    border:1px solid rgba(255,255,255,0.45);
+    color:#ffffff;
+    background:transparent;
+}
+
+.secondary:hover{
+    background:rgba(255,255,255,0.1);
+}
+
+/* ================= GENERAL SECTIONS ================= */
+
+section{
+    padding:75px 7%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title h2{
+    font-size:36px;
+    color:#061b2b;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#66788a;
+    max-width:650px;
+    margin:auto;
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:24px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.card{
+    background:#ffffff;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid #dcebed;
+    box-shadow:0 8px 25px rgba(6,27,43,0.06);
+    transition:0.25s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(6,27,43,0.12);
+}
+
+.icon{
+    width:52px;
+    height:52px;
+    border-radius:14px;
+    background:#e8f8f8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    margin-bottom:18px;
+}
+
+.card h3{
+    color:#087f8c;
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.card p{
+    color:#66788a;
+    font-size:14px;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    background:#eef7f8;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.feature{
+    background:#ffffff;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid #dcebed;
+}
+
+.feature-icon{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.feature strong{
+    display:block;
+    font-size:18px;
+    margin-bottom:7px;
+    color:#061b2b;
+}
+
+.feature p{
+    color:#66788a;
+    font-size:14px;
+}
+
+/* ================= SERVICE AREA ================= */
+
+.service-area{
+    text-align:center;
+    background:#ffffff;
+}
+
+.area-box{
+    max-width:850px;
+    margin:auto;
+    padding:35px 25px;
+    background:#f4f9fa;
+    border:1px solid #dcebed;
+    border-radius:20px;
+}
+
+.area-box h3{
+    color:#087f8c;
+    margin-bottom:18px;
+    font-size:22px;
+}
+
+.area-list{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.area{
+    background:#061b2b;
+    color:#ffffff;
+    padding:10px 18px;
+    border-radius:25px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+/* ================= PROMISE ================= */
+
+.promise{
+    background:#f7fbfc;
+}
+
+.promise-content{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+}
+
+.promise-content p{
+    color:#66788a;
+    font-size:16px;
+}
+
+/* ================= BOOKING ================= */
+
+.booking{
+    background:#061b2b;
+    color:#ffffff;
+}
+
+.booking .section-title h2{
+    color:#ffffff;
+}
+
+.booking .section-title p{
+    color:#b9d6d9;
+}
+
+.booking-box{
+    max-width:750px;
+    margin:auto;
+    background:#ffffff;
+    padding:32px;
+    border-radius:20px;
+    color:#102a43;
+}
+
+form{
+    display:grid;
+    gap:15px;
+}
+
+.form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+label{
+    font-size:13px;
+    font-weight:bold;
+    color:#102a43;
+    margin-bottom:-8px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:14px;
+    border-radius:10px;
+    border:1px solid #ccd8dd;
+    font-size:15px;
+    font-family:inherit;
+    outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#087f8c;
+}
+
+textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+.form-note{
+    font-size:12px;
+    color:#66788a;
+}
+
+.submit-btn{
+    border:0;
+    background:#19c7c9;
+    color:#061b2b;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    text-align:center;
+    background:#ffffff;
+}
+
+.contact h2{
+    font-size:34px;
+    color:#061b2b;
+    margin-bottom:10px;
+}
+
+.contact p{
+    color:#66788a;
+    margin-bottom:25px;
+}
+
+.contact-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.dark-btn{
+    background:#061b2b;
+    color:#ffffff;
+}
+
+.teal-btn{
+    background:#19c7c9;
+    color:#061b2b;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#03111c;
+    color:#b9c8d1;
+    text-align:center;
+    padding:30px 6%;
+    font-size:13px;
+}
+
+.footer-brand{
+    color:#ffffff;
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.footer-links{
+    margin:15px 0;
+}
+
+.footer-links a{
+    color:#b9c8d1;
+    text-decoration:none;
+    margin:0 8px;
+}
+
+.footer-links a:hover{
+    color:#19c7c9;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:58px;
+    height:58px;
+    background:#19c7c9;
+    color:#061b2b;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:27px;
+    font-weight:bold;
+    text-decoration:none;
+    box-shadow:0 8px 25px rgba(0,0,0,0.25);
+    z-index:999;
+    transition:0.2s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.08);
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:700px){
+
+    header{
+        padding:15px 5%;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .logo{
+        font-size:18px;
+    }
+
+    .hero{
+        padding:80px 6%;
+        min-height:560px;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    section{
+        padding:60px 6%;
+    }
+
+    .section-title h2{
+        font-size:30px;
+    }
+
+    .form-row{
+        grid-template-columns:1fr;
+    }
+
+    .booking-box{
+        padding:23px;
+    }
+
+    .contact h2{
+        font-size:29px;
+    }
+
+    .whatsapp{
+        width:55px;
+        height:55px;
+        right:16px;
+        bottom:16px;
+    }
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- ================= HEADER ================= -->
+
 <header>
-<div class="logo">SPOTLESS</div>
+
+<div class="logo">
+SPOTLESS
+<span>HOME CARE SERVICES</span>
+</div>
+
 <nav>
 <a href="#services">Services</a>
 <a href="#about">About</a>
+<a href="#area">Service Area</a>
+<a href="#booking">Book</a>
 <a href="#contact">Contact</a>
 </nav>
+
 </header>
 
+
+<!-- ================= HERO ================= -->
+
 <section class="hero">
-<h1>SPOTLESS HOME CARE SERVICES</h1>
-<p>Professional. Reliable. Hygienic. Premium home-care services delivered at your doorstep.</p>
-<a class="btn" href="#contact">Book a Service</a>
+
+<div class="hero-content">
+
+<div class="badge">
+PROFESSIONAL HOME CARE SERVICES
+</div>
+
+<h1>
+A Cleaner, Healthier<br>
+Home — <span>Professionally Cared For.</span>
+</h1>
+
+<p>
+SPOTLESS HOME CARE SERVICES provides dependable,
+professional home-care solutions with a strong focus on
+hygiene, quality and customer satisfaction.
+</p>
+
+<div class="hero-buttons">
+
+<a class="btn primary" href="#booking">
+Book a Service
+</a>
+
+<a class="btn secondary" href="#services">
+Explore Services
+</a>
+
+</div>
+
+</div>
+
 </section>
+
+
+<!-- ================= SERVICES ================= -->
 
 <section id="services">
-<div class="title">
+
+<div class="section-title">
+
 <h2>Our Services</h2>
-<p>Professional solutions for a cleaner, healthier home.</p>
+
+<p>
+Professional solutions for a cleaner, healthier and
+more comfortable home.
+</p>
+
 </div>
+
 
 <div class="services">
+
 <div class="card">
+
+<div class="icon">💧</div>
+
 <h3>Water Tank Cleaning</h3>
-<p>Professional cleaning and hygiene treatment for residential water tanks.</p>
+
+<p>
+Professional cleaning and hygiene treatment
+for residential water tanks.
+</p>
+
 </div>
 
+
 <div class="card">
+
+<div class="icon">🛡️</div>
+
 <h3>Home Pest Control</h3>
-<p>Reliable pest-control solutions designed for homes and families.</p>
+
+<p>
+Reliable pest-control solutions designed
+for homes and families.
+</p>
+
 </div>
 
+
 <div class="card">
+
+<div class="icon">🏠</div>
+
 <h3>Advanced Termite Control</h3>
-<p>Targeted termite-control solutions to help protect your property.</p>
+
+<p>
+Targeted termite-control solutions to help
+protect your property.
+</p>
+
 </div>
 
+
 <div class="card">
+
+<div class="icon">✨</div>
+
 <h3>Deep Home Cleaning</h3>
-<p>Detailed cleaning services for apartments and residential spaces.</p>
+
+<p>
+Detailed cleaning services for apartments
+and residential spaces.
+</p>
+
 </div>
+
 </div>
+
 </section>
+
+
+<!-- ================= ABOUT ================= -->
 
 <section id="about" class="about">
-<div class="title">
+
+<div class="section-title">
+
 <h2>Why Choose SPOTLESS?</h2>
-<p>We focus on quality, hygiene and customer satisfaction.</p>
+
+<p>
+Professional service built around quality,
+hygiene, reliability and customer trust.
+</p>
+
 </div>
+
 
 <div class="features">
-<div class="feature">
-<strong>✓ Professional</strong>
-<p>Trained and service-focused team.</p>
-</div>
 
 <div class="feature">
-<strong>✓ Hygienic</strong>
-<p>Clean and responsible service practices.</p>
-</div>
 
-<div class="feature">
-<strong>✓ Reliable</strong>
-<p>Service you can depend on.</p>
-</div>
+<div class="feature-icon">✓</div>
 
-<div class="feature">
-<strong>✓ Customer Focused</strong>
-<p>Your satisfaction comes first.</p>
-</div>
-</div>
-</section>
+<strong>Professional</strong>
 
-<section>
-<div class="title">
-<h2>Our Promise</h2>
-<p>Quality service. Honest communication. Better homes.</p>
-</div>
-<p style="max-width:750px;margin:auto;text-align:center">
-SPOTLESS HOME CARE SERVICES is built to provide dependable professional
-home-care solutions with a strong focus on hygiene, quality and customer trust.
+<p>
+Service-focused approach with attention
+to quality and detail.
 </p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">🧼</div>
+
+<strong>Hygienic</strong>
+
+<p>
+Clean and responsible service practices
+for your home.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">🔒</div>
+
+<strong>Reliable</strong>
+
+<p>
+Dependable service you can count on.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">♥</div>
+
+<strong>Customer Focused</strong>
+
+<p>
+Your satisfaction and peace of mind
+come first.
+</p>
+
+</div>
+
+</div>
+
 </section>
+
+
+<!-- ================= SERVICE AREA ================= -->
+
+<section id="area" class="service-area">
+
+<div class="section-title">
+
+<h2>Where We Serve</h2>
+
+<p>
+Professional home-care services available
+across selected areas of Mumbai.
+</p>
+
+</div>
+
+
+<div class="area-box">
+
+<h3>Our Current Service Areas</h3>
+
+<div class="area-list">
+
+<div class="area">Kandivali</div>
+<div class="area">Borivali</div>
+<div class="area">Malad</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= PROMISE ================= -->
+
+<section class="promise">
+
+<div class="section-title">
+
+<h2>Our Promise</h2>
+
+<p>
+Quality service. Honest communication. Better homes.
+</p>
+
+</div>
+
+
+<div class="promise-content">
+
+<p>
+At SPOTLESS HOME CARE SERVICES, our goal is to provide
+dependable professional home-care solutions with a
+strong focus on hygiene, quality and customer trust.
+Every service is approached with care, professionalism
+and respect for your home.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- ================= BOOKING ================= -->
+
+<section id="booking" class="booking">
+
+<div class="section-title">
+
+<h2>Book a Service</h2>
+
+<p>
+Tell us what you need and we'll get in touch with you.
+</p>
+
+</div>
+
+
+<div class="booking-box">
+
+<form onsubmit="sendWhatsApp(); return false;">
+
+<div class="form-row">
+
+<div>
+<label for="name">Your Name</label>
+<input id="name" type="text" placeholder="Enter your name" required>
+</div>
+
+<div>
+<label for="phone">Mobile Number</label>
+<input id="phone" type="tel" placeholder="Enter mobile number" required>
+</div>
+
+</div>
+
+
+<div>
+
+<label for="service">Select Service</label>
+
+<select id="service" required>
+
+<option value="">Choose a service</option>
+
+<option>Water Tank Cleaning</option>
+<option>Home Pest Control</option>
+<option>Advanced Termite Control</option>
+<option>Deep Home Cleaning</option>
+
+</select>
+
+</div>
+
+
+<div>
+
+<label for="date">Preferred Date</label>
+
+<input id="date" type="date">
+
+</div>
+
+
+<div>
+
+<label for="area-select">Service Area</label>
+
+<select id="area-select" required>
+
+<option value="">Select your area</option>
+<option>Kandivali</option>
+<option>Borivali</option>
+<option>Malad</option>
+
+</select>
+
+</div>
+
+
+<div>
+
+<label for="requirements">Requirements</label>
+
+<textarea
+id="requirements"
+placeholder="Tell us briefly what service you need..."
+></textarea>
+
+</div>
+
+
+<p class="form-note">
+When you submit this form, WhatsApp will open with
+your enquiry details ready to send to SPOTLESS.
+</p>
+
+
+<button class="submit-btn" type="submit">
+Send Enquiry on WhatsApp
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
 
 <section id="contact" class="contact">
-<h2>Need a Professional Home Service?</h2>
-<p>Contact SPOTLESS HOME CARE SERVICES today.</p>
-<br>
-<a class="btn" href="https://wa.me/91XXXXXXXXXX">WhatsApp Us</a>
+
+<h2>Need Professional Home Care?</h2>
+
+<p>
+Contact SPOTLESS HOME CARE SERVICES today.
+</p>
+
+
+<div class="contact-buttons">
+
+<a
+class="btn dark-btn"
+href="tel:+919664354030"
+>
+📞 Call Us
+</a>
+
+
+<a
+class="btn teal-btn"
+href="https://wa.me/919664354030"
+target="_blank"
+>
+💬 WhatsApp
+</a>
+
+
+<a
+class="btn dark-btn"
+href="mailto:spotlesshomecareservices@gmail.com"
+>
+✉ Email Us
+</a>
+
+
+<a
+class="btn teal-btn"
+href="https://instagram.com/spotless_2020"
+target="_blank"
+>
+◎ Instagram
+</a>
+
+</div>
+
 </section>
 
+
+<!-- ================= FOOTER ================= -->
+
 <footer>
+
+<div class="footer-brand">
+SPOTLESS HOME CARE SERVICES
+</div>
+
+<p>
+Professional • Reliable • Hygienic • Customer Focused
+</p>
+
+<div class="footer-links">
+
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#area">Service Area</a>
+<a href="#booking">Book</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+<p>
 © 2026 SPOTLESS HOME CARE SERVICES. All Rights Reserved.
+</p>
+
 </footer>
+
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+
+<a
+class="whatsapp"
+href="https://wa.me/919664354030"
+target="_blank"
+aria-label="WhatsApp SPOTLESS"
+>
+WA
+</a>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+function sendWhatsApp(){
+
+    const name =
+    document.getElementById("name").value;
+
+    const phone =
+    document.getElementById("phone").value;
+
+    const service =
+    document.getElementById("service").value;
+
+    const date =
+    document.getElementById("date").value;
+
+    const area =
+    document.getElementById("area-select").value;
+
+    const requirements =
+    document.getElementById("requirements").value;
+
+
+    const message =
+`Hello SPOTLESS HOME CARE SERVICES,
+
+I would like to enquire/book a service.
+
+Name: ${name}
+Mobile: ${phone}
+Service: ${service}
+Preferred Date: ${date || "Not specified"}
+Service Area: ${area}
+
+Requirements:
+${requirements || "Not specified"}
+
+Thank you.`;
+
+
+    const whatsappURL =
+    "https://wa.me/919664354030?text="
+    + encodeURIComponent(message);
+
+
+    window.open(whatsappURL,"_blank");
+
+}
+
+</script>
+
 
 </body>
 </html>
